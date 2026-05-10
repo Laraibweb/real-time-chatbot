@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chatbot Demo</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <div>
+        <h1>Chatbot</h1>
+        <p>Type a message and the bot will answer.</p>
+      </div>
+    </header>
+
+    <main class="chat-container">
+      <div class="message-window" id="messageWindow" aria-live="polite"></div>
+    </main>
+
+    <form class="chat-form" id="chatForm">
+      <input
+        type="text"
+        id="messageInput"
+        placeholder="Write your message..."
+        autocomplete="off"
+        required
+      />
+      <button type="submit">Send</button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
